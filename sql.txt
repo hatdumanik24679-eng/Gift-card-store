@@ -1,0 +1,6 @@
+CREATE TABLE gift_cards (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    number VARCHAR(255),
+    cid VARCHAR(255),
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
